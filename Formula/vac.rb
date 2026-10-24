@@ -3,8 +3,8 @@ class Vac < Formula
 
   desc "Vacuum up cruft from your AI coding-agent sessions (Kiro CLI & Claude Code)"
   homepage "https://github.com/homeo26/vac"
-  url "https://files.pythonhosted.org/packages/7a/93/631ce434d52142160ecc6bb68d9e222aee664755fe7b8129fa6f925ace9c/vac_cli-0.1.0.tar.gz"
-  sha256 "ecdd82217680fa5907a07c3aa74adf7a85d5357445ffdf00ca51be8b5f9b847d"
+  url "https://files.pythonhosted.org/packages/02/7e/2571883bdac5b1c9a704a86ad50b774ddb63b9db289b81b4f09d59a6d694/vac_cli-0.2.0.tar.gz"
+  sha256 "b9cac7def39b5418584c4ab7cc20a9695599976ea0abf97d27f0ce2fccaa7484"
   license "MIT"
 
   depends_on "python@3.12"
